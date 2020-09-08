@@ -32,7 +32,7 @@ from here, you can type in the commands given via the lab. You can use `exit` to
 
 **Commands to create VLANS on switch:**
 
-I didn't use the commands to create the VLANs
+I didn't use the commands to create the VLANs `I can come back and edit this to note the commands for future reference`
 
 **Setting access and trunk ports on switch:**
 
