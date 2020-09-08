@@ -16,7 +16,7 @@ StuLab2 | VLAN 140 | 35 | 10.10.12.65 - 10.10.12.126 | /26
 
 **Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in:**
 
-First on, for example, an edge switch, you open the CLI. It will come up with 
+First on, for example, an edge switch, you open the CLI. It will (sometimes) tell you to hit `ENTER` to start. Upon doing so, it will come up with 
 
 nameForSwitch`>`
 
@@ -28,7 +28,7 @@ and then after that you type `config` and it ends up as
 
 `(config)#`
 
-from here, you can type in the commands given via the lab. You can use `exit` to return to `>`. 
+from here, you can type in the commands given via the lab. You can use `exit` to return to `#` and then `>`. 
 
 **Commands to create VLANS on switch:**
 
