@@ -12,15 +12,15 @@ StuLab1 | VLAN 130 | 35 | 10.10.12.1 - 10.10.12.62 | /26
 
 StuLab2 | VLAN 140 | 35 | 10.10.12.65 - 10.10.12.126 | /26
 
-_Tech Journal Entry for Lab 2-1 Subnet Design_
+### _Tech Journal Entry for Lab 2-1 Subnet Design_
 
 **Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in:**
 
 First on, for example, an edge switch, you open the CLI. It will come up with 
 
-`>`
+nameForSwitch`>`
 
-as the CLI tag, so then you type `enable` and it will turn into
+as the CLI tag, so then you type `enable` and it will turn into (*The nameForSwitch will always be before the little tag)
 
 `#`
 
