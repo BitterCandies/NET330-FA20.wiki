@@ -12,13 +12,15 @@ Came here for troubleshooting?
 
 `config t`
 
-`interface vlan xxx`
+`interface vlan xxx` | `interface range FastEthernet 0/x-x`
 
 `ip helper-address x.x.x.x`
 
-`ip address x.x.x.x`
+`ip address {ip} {then netmask}`
 
 `no shutdown` (for VLAN 1)
+
+`switchport access vlan x` (for interface range)
 
 **Walkthrough Time**
 
@@ -55,13 +57,17 @@ The Edge layer has:
 
 These are also 2960s. Connect the core switches to the hospital router via the dotted path. The core switches then connect to the edge switches with the same path. Only Edge devices connect to switches with copper straight-through cables.
 
-On the router, enable routing via `ip routing` in the CLI. Add the VLANs to the router database. Add the IP addresses to the VLAN interfaces. `enable` >> `config t` >> `interface VLAN xxx` >> `ip address x.x.x.x`. **The router connects to the core switches via trunk ports**.
+On the router, enable routing via `ip routing` in the CLI. Add the VLANs to the router database. Add the IP addresses to the VLAN interfaces. `enable` >> `config t` >> `interface VLAN xxx` >> `ip address {ip} {netmask}`. **The router connects to the core switches via trunk ports**.
 
 __Don't forget to turn on VLAN 1 on the router__
 
 Configure the North Core switch by adding the VLANs like on the router. **The core switches also connect to the edge switches via trunk ports**.
 
 Configure the North Wing switch by assigning 6 ports for Clinic, 4 for Visitor, and 6 for Office. 
+
+`interface range FastEthernet 0/x-x`
+
+`switchport access vlan x`
 
 Add a few clients with a minimum of one per VLAN just for testing. They use copper straight-through. Duplicate those as well for South Wing.
 
@@ -75,6 +81,7 @@ The required input info is:
 * Pool Name
 * Default Gateway
 * Starting IP Address (for hosts)
+* Net-Mask for subnet
 * Max number of hosts
 * DNS IP
 
