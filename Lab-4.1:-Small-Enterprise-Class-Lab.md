@@ -22,6 +22,8 @@ Came here for troubleshooting?
 
 `switchport access vlan x` (for interface range)
 
+_Advice for PT: Keep track of your static IPs_
+
 **Walkthrough Time**
 
 First, plan the subnet scheme (as it says in the lab of course).
@@ -59,7 +61,7 @@ These are also 2960s. Connect the core switches to the hospital router via the d
 
 On the router, enable routing via `ip routing` in the CLI. Add the VLANs to the router database. Add the IP addresses to the VLAN interfaces. `enable` >> `config t` >> `interface VLAN xxx` >> `ip address {ip} {netmask}`. **The router connects to the core switches via trunk ports**.
 
-__Don't forget to turn on VLAN 1 on the router__
+**Don't forget to turn on VLAN 1 on the router**
 
 Configure the North Core switch by adding the VLANs like on the router. **The core switches also connect to the edge switches via trunk ports**.
 
