@@ -30,7 +30,7 @@ I used the following:
 
 Subnet Name | NetAddress | NetMask | VLAN | Host Ranges | Default Gateway | DHCP Pool Ranges
 
-Clinic | 10.10.0.0 | /23 | VLAN 100 | 0.1 - 1.254 | 0.1 | 0.20 - 1.75
+Clinic | 10.10.0.0  | /23 | VLAN 100 | 0.1 - 1.254 | 0.1 | 0.20 - 1.75
 
 Visitor | 10.10.2.0 | /23 | VLAN 120 | 2.1 - 3.254 | 2.1 | 2.20 - 3.75
 
