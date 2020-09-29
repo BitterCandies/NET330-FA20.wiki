@@ -24,7 +24,7 @@ Then, create the access-list (on R1, with no interface) that defines who can use
 
 `access-list 1 permit 192.168.0.0 0.0.0.255`
 
-Then, specify that the access-list (the 192.168 IPs) can be translated to 30.0.0.12 (the "test" pool) when stuff crosses over the inside/outside boundary (R1's FE 0/0 and Serial 0/0/0).
+Then, specify that the access-list (the 192.168 IPs) can be translated to 30.0.0.120 (the "test" pool) when stuff crosses over the inside/outside boundary (R1's FE 0/0 and Serial 0/0/0).
 
 `ip nat inside source list 1 pool test overload`
 
