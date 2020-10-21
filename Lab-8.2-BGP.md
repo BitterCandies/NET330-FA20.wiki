@@ -12,7 +12,7 @@ The 1010 is the peer's AS. Now, add the networks that are within the 3033 area (
 
 `redistribute ospf 1`
 
-If ospf 1 is set up with all of the internal networks, then BGP will be able to take the already-set up networks into its database (or whatever you call it). I read that when you exit `config-router#` to `config#` that using the command `do write` is useful. I didn't know if there was a difference, but it didn't hurt to use it anyway.
+If ospf 1 is set up with all of the internal networks, then BGP will be able to take the already-set up networks into its database (or whatever you call it). I read that when you exit `(config-router)#` to `(config)#` that using the command `do write` is useful. I didn't know if there was a difference, but it didn't hurt to use it anyway.
 
 In the Vermont router, you'd do the following:
 
@@ -36,9 +36,9 @@ Do that for Pacific, Partner, and Customer.
 
 Pacific has neighbors 1.1, 3.2, and 4.2. They advertise 3.0 and 4.0 (because their ips for those ports are 3.1 and 4.1 - they are the gateway).
 
-Partner has neighbor 3.1. They advertise 10.15.6.0.
+Partner (AS 34908) has neighbor 3.1. They advertise 10.15.6.0.
 
-Customer has neighbor 4.1. They advertise 10.200.24.0.
+Customer (AS 1532) has neighbor 4.1. They advertise 10.200.24.0.
 
 For looking at the settings, the following commands are useful:
 
