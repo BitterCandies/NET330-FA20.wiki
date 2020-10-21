@@ -40,7 +40,7 @@ Partner (AS 34908) has neighbor 3.1. They advertise 10.15.6.0.
 
 Customer (AS 1532) has neighbor 4.1. They advertise 10.200.24.0.
 
-For looking at the settings, the following commands are useful:
+For looking at the settings, the following commands are useful under `Router#`:
 
 `sh ip bgp summary` This shorts a short, nice summary of the bgp neighbors. You can also see the neighbors by using `sh ip bgp neighbors`.
 
