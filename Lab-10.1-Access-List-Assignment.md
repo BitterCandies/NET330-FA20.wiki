@@ -1,4 +1,4 @@
-The first goal is to test all of the connections by pinging to and from various devices.
+Note: Use `sh access-lists` in `R1#` to test whether the acl has shown up. The first goal is to test all of the connections by pinging to and from various devices.
 
 Secondly, go onto R3 into the `R3(config)#`
 
