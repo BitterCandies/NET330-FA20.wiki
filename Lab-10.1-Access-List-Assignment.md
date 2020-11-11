@@ -8,7 +8,7 @@ Secondly, go onto R3 into the `R3(config)#`
 
 `permit any`
 
-`exit`
+`exit` _back to R3(config)#_
 
 `int se0/0/0`
 
@@ -24,7 +24,7 @@ In `R2(config)#`
 
 `permit any any`
 
-`exit`
+`exit` _back to R2(config)#_
 
 `int se0/0/0`
 
@@ -40,7 +40,7 @@ This should be fairly simple, and for this lab, I did the ISP to the file server
 
 `permit any any`
 
-`exit`
+`exit` _back to R1(config)#_
 
 `int fa0/0`
 
@@ -54,7 +54,7 @@ That should stop the ISP from reaching the file server and only the file server 
 
 `deny ip any any`
 
-`exit`
+`exit` _back to R1(config)#_
 
 `int fa0/0`
 
