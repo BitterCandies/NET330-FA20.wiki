@@ -1,0 +1,1 @@
+First, [here's](https://docs.google.com/spreadsheets/d/16sE-AoJJFZFHzWhqH74g12652WI-S_p-K-ApC4P40o4/edit?usp=sharing) the subnetting table that was used
